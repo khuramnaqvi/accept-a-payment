@@ -1,6 +1,4 @@
-.env
 .DS_Store
-.vscode
 .secrets
 
 # Node files
@@ -125,3 +123,4 @@ fastlane/screenshots/**/*.png
 fastlane/test_output
 
 spec/examples.txt
+config.bat
