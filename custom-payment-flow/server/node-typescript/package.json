@@ -4,9 +4,9 @@
   "description": "Stripe payment sample.",
   "main": "dist/server.js",
   "scripts": {
-    "build": "node_modules/typescript/bin/tsc",
+    "build": "node init && node_modules/typescript/bin/tsc",
     "prestart": "npm run build",
-    "start": "node .",
+    "start": "node init && node .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "stripe-samples",

@@ -6,6 +6,8 @@ import os
 from flask import Flask, render_template, jsonify, request, send_from_directory
 from dotenv import load_dotenv, find_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv(find_dotenv())
 
 # For sample support and debugging, not required for production:
